@@ -1,0 +1,99 @@
+:root {
+    --primary: #0062ff;
+    --bg: #f8f9fc;
+    --text: #1a1a1a;
+    --card: #ffffff;
+    --border: #e0e4ea;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: var(--card);
+    width: 90%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    text-align: center;
+    color: var(--primary);
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+    margin-top: 10px;
+}
+
+#micBtn {
+    padding: 10px 16px;
+    background: #fff;
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+    margin-bottom: 15px;
+}
+
+#micBtn.active {
+    background: #ff4757;
+    border-color: #ff4757;
+    color: white;
+}
+
+#submitBtn {
+    width: 100%;
+    padding: 14px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: filter 0.2s;
+}
+
+#submitBtn:hover {
+    filter: brightness(1.1);
+}
+
+#result {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f0f7ff;
+    border-left: 5px solid var(--primary);
+    border-radius: 8px;
+    line-height: 1.6;
+}
